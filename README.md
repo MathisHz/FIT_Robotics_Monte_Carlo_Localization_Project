@@ -1,7 +1,8 @@
 # VUT FIT - Robotics (ROBa) - Monte Carlo Localization (MCL) Software Project
 
-**Academic Year**: 2026/2027, winter semester
-**Author**: Mathis Hernandez *(xhernam00, 295585)*
+**Academic Year**: 2026/2027, winter semester  
+**Author**: Mathis Hernandez *(xhernam00, 295585)*  
+**Github** : https://github.com/MathisHz/FIT_Robotics_Monte_Carlo_Localization_Project
 
 2D particle filter localization for a mobile robot in a known $10 \times 10$ occupancy grid map, using a noisy odometry motion model and a simulated 8-beam Lidar (ray casting).
 
