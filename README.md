@@ -6,7 +6,7 @@
 
 2D particle filter localization for a mobile robot in a known $10 \times 10$ occupancy grid map, using a noisy odometry motion model and a simulated 8-beam Lidar (ray casting).
 
-![GUI screenshot](gui.png)
+<p align="center"> <img src=gui.png alt="GUI Screenshot" width="80%"> </p>
 
 ---
 
