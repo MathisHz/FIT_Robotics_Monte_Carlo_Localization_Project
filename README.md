@@ -60,7 +60,9 @@ Run *(with the default 400 particles)*:
 
 ```bash
 make gui
+```
 or
+```bash
 python3 gui.py
 ```
 
@@ -68,7 +70,9 @@ Or specify a custom number of particles:
 
 ```bash
 make gui 1000
+```
 or
+```bash
 python3 gui.py 1000
 ```
 
@@ -87,14 +91,18 @@ Run the benchmark without GUI *(with the default 40 steps)*:
 
 ```bash
 make eval
+```
 or
+```bash
 python3 eval.py
 ```
 
 Or specify a custom number of steps:
 ```bash
 make eval 100
+```
 or
+```bash
 python3 eval.py 100
 ```
 
